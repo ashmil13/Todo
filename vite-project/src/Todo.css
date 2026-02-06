@@ -1,0 +1,64 @@
+.bx-content{
+ border: 1px solid rgb(234, 234, 234); 
+ height: 500px;
+ width: 600px;  
+background: transparent;
+
+background-size: cover;
+border-radius: 20px;
+background-repeat: no-repeat;
+overflow-x: auto;
+
+}
+
+.inp{
+height: 50px;
+width: 300px;
+margin-right: 50px;
+background-color: rgb(255, 255, 255);
+border: none;
+border-radius: 5px;
+color: black;
+margin: 20px;
+font-size: xx-large;
+font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+font-weight: bold;
+}
+
+.bbn{
+    background-color: blue;
+    height: 55px;
+    border: none;
+    margin: 12px;
+    width: 150px;
+}
+
+.list-items{
+ height: auto;
+ width: auto;
+margin-top: 12px;
+font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+font-weight: bolder;
+font-size: x-large;
+ 
+}
+
+.dbn{
+     background-color: blue;
+    height: 50px;
+    border: none;
+    margin-left: 10px;
+    margin-right: 10px;
+   
+}
+
+
+
+.vot{
+    display: flex;
+    justify-content: space-between;
+    border: 2px wheat solid;
+    margin: 12px;
+    border-radius: 12px;
+    padding: 12px;
+}
